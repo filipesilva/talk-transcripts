@@ -31,6 +31,7 @@ Talks by Rich Hickey
 * **[The Design of Datomic (03/2012)](DesignOfDatomic.md)**
 * **[Areas of Interest for Clojure's Core (11/2011)](AreasOfInterestForClojuresCore.md)**
 * **[Simple Made Easy (9/2011)](SimpleMadeEasy.md)** [[version with text for most slides]](SimpleMadeEasy-mostly-text.md)
+* **[ClojureScript Release (07/2011)](ClojureScriptRelease.md)**
 * **[Rich Hickey Q & A (2011)](RichHickeyQandA.md)**
 * **[Hammock Driven Development (10/2010)](HammockDrivenDev.md)** [[version with text for most slides]](HammockDrivenDev-mostly-text.md)
 * **[Persistent Data Structures and Managed References (10/2009)](PersistentDataStructure.md)** [[version with text for most slides]](PersistentDataStructure-mostly-text.md)
