@@ -17,6 +17,7 @@ Talks by Rich Hickey
 * **[The Functional Database (06/2013)](FunctionalDatabase.md)**
 * **[The Language of the System (11/2012)](LanguageSystem.md)** [[version with text for most slides]](LanguageSystem-mostly-text.md)
 * **[Deconstructing the Database (11/2012)](DeconstructingTheDatabase.md)**
+* **[Datomic (07/2012)](Datomic.md)**
 * **[The Value of Values (30 min version) (07/2012)](ValueOfValues.md)** [[version with text for most slides]](ValueOfValues-mostly-text.md)
 * **[The Database as a Value (06/2012)](DatabaseAsAValue.md)**
 * **[Reducers (06/2012)](Reducers.md)**
