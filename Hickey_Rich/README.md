@@ -1,6 +1,7 @@
 Talks by Rich Hickey
 --------------------
 
+* **[In Context (10/2026)](InContext.md)**
 * **[Clojure documentary - How One Programmer's Pet Project Changed the Way We Think About Software (4/2026)](ClojureDocumentary.md)**
 * **[Clojure/Conj 2025 Opening Remarks (11/2025)](ConjOpeningRemarks2025.md)**
 * **[Design In Practice (4/2023)](DesignInPractice.md)**
