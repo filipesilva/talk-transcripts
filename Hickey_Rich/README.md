@@ -18,6 +18,7 @@ Talks by Rich Hickey
 * **[The Language of the System (11/2012)](LanguageSystem.md)** [[version with text for most slides]](LanguageSystem-mostly-text.md)
 * **[Deconstructing the Database (11/2012)](DeconstructingTheDatabase.md)**
 * **[The Value of Values (30 min version) (07/2012)](ValueOfValues.md)** [[version with text for most slides]](ValueOfValues-mostly-text.md)
+* **[The Database as a Value (06/2012)](DatabaseAsAValue.md)**
 * **[Reducers (06/2012)](Reducers.md)**
 * **[Writing Datomic in Clojure (05/2012)](WritingDatomicInClojure.md)**
 * **[The Value of Values (1 hour version) (05/2012)](ValueOfValuesLong.md)**
