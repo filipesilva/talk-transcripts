@@ -12,6 +12,7 @@ Talks by Rich Hickey
 * **[Inside Transducers (11/2014)](InsideTransducers.md)** [[version with text for most slides]](InsideTransducers-mostly-text.md)
 * **[Transducers (09/2014)](Transducers.md)** [[version with text for most slides]](Transducers-mostly-text.md)
 * **[Implementation details of core.async Channels (06/2014)](ImplementationDetails.md)** [[version with text for most slides]](ImplementationDetails-mostly-text.md)
+* **[Harmonikit (11/2013)](Harmonikit.md)**
 * **[Design, Composition and Performance (11/2013)](DesignCompositionPerformance.md)** [[version with text for most slides]](DesignCompositionPerformance-mostly-text.md)
 * **[Clojure core.async Channels (09/2013)](CoreAsync.md)** [[version with text for most slides]](CoreAsync-mostly-text.md)
 * **[The Functional Database (06/2013)](FunctionalDatabase.md)**
